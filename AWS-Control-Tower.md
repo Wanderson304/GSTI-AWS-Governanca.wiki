@@ -1,0 +1,1 @@
+A forma mais fácil de configurar e controlar um ambiente multicontas da AWS seguro e em conformidade
