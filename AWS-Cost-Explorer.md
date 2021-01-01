@@ -1,2 +1,5 @@
 
 O AWS Cost Explorer tem uma interface fácil de usar que permite ver, compreender e gerenciar os custos e o uso da AWS com o passar do tempo. Comece a usar rapidamente criando relatórios personalizados (como dados de tabela e gráficos) que analisam os dados de uso e custos, ambos em um nível mais resumido (por exemplo, exibindo os custos e o uso totais em todas as contas) ou para solicitações altamente específicas (por exemplo, os custos da m2.2xlarge na conta Y marcados como “projeto: secretProject”). O AWS Cost Explorer permite uma análise detalhada dos dados de custos e uso para identificar tendências, indicar os fatores determinantes dos custos e detectar anomalias.
+
+[EP 16 - Como controlar os custos na AWS](https://www.youtube.com/watch?v=hg4BdoHZk3I) <br>
+[EP 17 - Como controlar os custos na AWS - mão na massa](https://www.youtube.com/watch?v=Qtmv82uwnxI) <br>
