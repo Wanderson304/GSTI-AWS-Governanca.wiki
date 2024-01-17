@@ -6,4 +6,7 @@ O AWS Organizations ajuda a governar de maneira central seu ambiente conforme vo
 
 [Doc Organizações AWS](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html) <br>
 
+[AWS Organizations - Introdução - O que é? Como configurar?](https://www.youtube.com/watch?v=5WpyeB2SAeU) <br>
+[AWS Organizations | organize suas contas AWS](https://www.youtube.com/watch?v=QLb9rhs3gu0&list=PLJu3yvkeShxQH-jVOPNRIrdcR9Sq_B8Ih) <br>
+
 **Outros**
