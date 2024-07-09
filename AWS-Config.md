@@ -2,7 +2,8 @@ O AWS Config é um serviço que permite acessar, auditar e avaliar as configura�
 
 **AWS Config**
 
-[Doc Config](https://aws.amazon.com/pt/config/) 
+[Página de serviço Config](https://aws.amazon.com/pt/config/) 
+[Doc Config](https://docs.aws.amazon.com/config/latest/developerguide/how-does-config-work.html) <br>
 
 [Easily Transform Compliance to Code Using AWS Config, Config Rules, and the Rules Development Kit](https://www.youtube.com/watch?v=fBewaclMo2s) <br>
 [Get More Out of AWS Config by Using Multi-Account, Multi-Region Advanced Queries](https://www.youtube.com/watch?v=By7GAhp2OyI) <br>
